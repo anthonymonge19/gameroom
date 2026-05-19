@@ -1,0 +1,16 @@
+{
+  "name": "gameroom",
+  "version": "1.0.0",
+  "description": "Convenience scripts to run both server and client",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "start": "node server/index.js",
+    "server": "cd server && node index.js",
+    "client": "cd client && npx vite",
+    "dev:server": "cd server && npx nodemon index.js",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  }
+}
